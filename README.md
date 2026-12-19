@@ -1,33 +1,31 @@
-# 🧠 Fake News Detector — AI-Powered WhatsApp News Verifier
+# Fake News Detector · Frontend ML Simulation
 
-## 📌 Project Overview
-The **Fake News Detector** is an AI-based web application designed to identify and flag misleading or fake news content, particularly targeting the spread of misinformation through platforms like WhatsApp and social media.  
-It uses **Machine Learning (ML)** and **Natural Language Processing (NLP)** models to analyze text and determine the authenticity of news articles or messages.
+An interactive React prototype for exploring how a news-credibility interface might present classification, sentiment and source-verification results.
 
----
+**Important:** the displayed model metadata, sample scores and predictions are simulated using browser-side mock data. They do not represent trained models, measured accuracy or verified fact-checking.
 
-## 🚀 Key Features
-- 🔍 **Real-time Fake News Detection** — Instantly verify news headlines or text.
-- 🤖 **AI-Powered Model** — Uses trained ML/NLP models to classify content as *Real* or *Fake*.
-- 📊 **Confidence Score** — Displays how confident the model is in its prediction.
-- 💾 **Dataset Integration** — Supports training on user-provided or public fake news datasets.
-- 🧩 **Beautiful UI** — Built using **React.js** and styled with **Tailwind CSS** for a clean, responsive interface.
+`React` · `JavaScript` · `Tailwind CSS` · `Create React App`
 
----
+## Engineering map
 
-## 🧰 Tech Stack
-| Layer | Technology |
-|--------|-------------|
-| Frontend | React.js, Tailwind CSS |
-| Backend | FastAPI / Node.js (depending on implementation) |
-| ML Model | Scikit-learn / TensorFlow / Custom Text Classifier |
-| Hosting | GitHub Pages / Render / Vercel |
-| Version Control | Git & GitHub |
+| Path | Purpose |
+| --- | --- |
+| [`src/MLEnhancedFakeNewsDetector.jsx`](src/MLEnhancedFakeNewsDetector.jsx) | Mock model metadata, sample articles, and interactive results interface |
+| [`src/App.js`](src/App.js) | React application |
+| [`src/App.test.js`](src/App.test.js) | Existing frontend test scaffold |
+| [`package.json`](package.json) | Dependencies and start/build/test scripts |
 
----
+## Run locally
 
-## ⚙️ How to Run Locally
-
-### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/JSR2406/MINI-PROJECT-FAKE-NEWS-DETECTOR-.git
+npm ci
+npm start
+```
+
+Open `http://localhost:3000`. Use `npm run build` for the bundle and `npm test` for the existing frontend tests.
+
+[Hosted demo](https://mini-project-fake-news-detector.vercel.app) is a UI demonstration, not an authoritative misinformation assessment.
+
+## Contributing
+
+Review the implementation before proposing changes. Keep changes scoped to mock scenarios, UI behavior, or reproducible evaluation for a future real model, include a reproducible example or validation step, and submit a pull request against the default branch. Never commit credentials or real user data.
