@@ -1,3 +1,4 @@
+import { test, expect, vi } from "vitest";
 import { reviewClaim, MAX_CLAIM_LENGTH } from './claimReview';
 import cases from './fixtures/reviewEval.json';
 
@@ -28,9 +29,9 @@ test('bounded input, deterministic empty abstention and no URL secret echo',()=>
 
 test('review never contacts network or stores the input',()=>{
   const original = global.fetch;
-  const request = jest.fn(() => { throw new Error('Network should not be used'); });
+  const request = vi.fn(() => { throw new Error('Network should not be used'); });
   global.fetch = request;
-  const storage = jest.spyOn(Storage.prototype,'setItem');
+  const storage = vi.spyOn(Storage.prototype,'setItem');
   try {
     reviewClaim('URGENT!!!','https://example.invalid/');
     expect(request).not.toHaveBeenCalled();

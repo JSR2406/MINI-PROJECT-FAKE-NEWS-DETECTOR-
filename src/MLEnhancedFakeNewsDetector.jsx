@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Shield, Search, Link2, ListChecks, AlertCircle, ClipboardList } from "lucide-react";
 import { reviewClaim, MAX_CLAIM_LENGTH, MAX_SOURCE_LENGTH } from "./claimReview";
 import { reviewExamples } from "./fixtures/reviewExamples";

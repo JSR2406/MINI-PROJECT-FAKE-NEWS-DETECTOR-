@@ -1,4 +1,4 @@
-import React from "react";
+
 import MLEnhancedFakeNewsDetector from "./MLEnhancedFakeNewsDetector";
 
 function App() {
